@@ -5,6 +5,7 @@
         "dev": "vite",
         "build": "vite build",
         "serve": "vite preview"
+        "build": "npx tailwindcss -i ./resources/css/app.css -o ./public/css/app.css --minify"
     },
     "devDependencies": {
         "@tailwindcss/forms": "^0.5.2",
