@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+    font-family: 'Galano Grotesque Alt'; /* match this with tailwind config */
+    src: url('/fonts/GalanoGrotesque-Regular.woff2') format('woff2');
+}
