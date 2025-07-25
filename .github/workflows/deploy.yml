@@ -32,6 +32,10 @@ jobs:
       - name: Build Tailwind CSS
         run: npm run build
 
+      - name: Write .env file
+        run: |
+          echo "${{ secrets.LARAVEL_ENV }}" > .env
+
       - name: Upload via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
